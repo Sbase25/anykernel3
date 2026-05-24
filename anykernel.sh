@@ -5,19 +5,21 @@
 # global properties
 properties() { '
 kernel.string=a52xq kernel by Sbase25 AOSP touchGrassKernel
-do.devicecheck=1
+do.devicecheck=0
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
 device.name1=a52xq
 device.name2=SM-A526B
-device.name3=toroplus
-device.name4=tuna
+device.name3=
+device.name4=
 device.name5=
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
+block=/dev/block/by-name/boot
+has_dimm=false
 '; } # end properties
 
 
